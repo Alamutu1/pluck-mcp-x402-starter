@@ -1,0 +1,146 @@
+{
+  "capturedAt": "2026-12-11T04:33:57.955Z",
+  "source": "https://plucklive.com",
+  "calls": {
+    "url-markdown": {
+      "description": "URL-to-Markdown extractor",
+      "url": "https://plucklive.com/api/v1/url-markdown?url=https%3A%2F%2Fplucklive.com",
+      "status": 200,
+      "body": {
+        "url": "https://plucklive.com/",
+        "title": "Pluck | TikTok Shop Compliance Guard & 23 Ecommerce Agent APIs",
+        "description": "Fix TikTok Shop US post-Dec 8 AHR violations, 31-day settlement holds, and SPS drops. Free 25-SKU Shopify scanner, Seller Center Appeal #1 & #2 generator, Chrome extension, and 23 x402/MCP APIs.",
+        "canonical": null,
+        "price": null,
+        "currency": null,
+        "headings": [
+          "# Pluck: TikTok Shop US Compliance Guard, AHR & SPS Appeal Generators, and 23 Ecommerce MCP / x402 APIs"
+        ],
+        "markdown": "# Pluck: TikTok Shop US Compliance Guard, AHR & SPS Appeal Generators, and 23 Ecommerce MCP / x402 APIs\n\n \nStop TikTok Shop US payout freezes before your next Shopify sync. Audit up to 25 SKUs free against 18 US policy rules, draft Seller Center violation appeals and 30-order SPS metric appeals (NBFR, NRR, CSAT, AHT, SFCR), or call 23 read-only ecommerce AI tools via Streamable HTTP MCP, Base USDC x402 v2, Tempo MPP, or a free 30-day API key.",
+        "links": [],
+        "jsonLdTypes": [
+          "SoftwareApplication",
+          "Offer"
+        ],
+        "wordCount": 79,
+        "latencyMs": 46
+      }
+    },
+    "seo-meta-audit": {
+      "description": "Technical SEO + AI/GEO readiness audit (0-100)",
+      "url": "https://plucklive.com/api/v1/seo-meta-audit?url=https%3A%2F%2Fplucklive.com",
+      "status": 200,
+      "body": {
+        "url": "https://plucklive.com/",
+        "seoGeoScore": 76,
+        "grade": "B",
+        "title": {
+          "text": "Pluck | TikTok Shop Compliance Guard & 23 Ecommerce APIs",
+          "length": 56,
+          "ok": true
+        },
+        "description": {
+          "text": "Fix TikTok Shop US post-Dec 8 AHR violations, 31-day settlement holds, and SPS drops. Free 25-SKU Shopify scanner, Seller Center Appeal #1 & #2 generator, Chrome extension, and 23 x402/MCP APIs.",
+          "length": 194,
+          "ok": false
+        },
+        "canonical": null,
+        "h1Count": 1,
+        "hasViewport": true,
+        "hasOpenGraph": true,
+        "hasTwitterCard": true,
+        "jsonLdTypes": [
+          "SoftwareApplication",
+          "Offer"
+        ],
+        "hasLlmsTxt": true,
+        "robotsTxtFound": true,
+        "aiCrawlersBlocked": [],
+        "fixes": [
+          "Set meta description to 90-170 chars (currently 194).",
+          "Add <link rel=\"canonical\"> to consolidate ranking signals."
+        ],
+        "latencyMs": 24
+      }
+    },
+    "score-hook": {
+      "description": "3-second TikTok Shop hook scorer (0-3 scale)",
+      "url": "https://plucklive.com/api/v1/score-hook?hook=Stop%20losing%20money%20on%20TikTok%20Shop%20violations&product=Skincare%20serum",
+      "status": 200,
+      "body": {
+        "score": 0.16,
+        "verdict": "weak",
+        "probabilities": {
+          "0": 0.864269258292793,
+          "1": 0.11439158409085252,
+          "2": 0.015002392132997784,
+          "3": 0.006336765483356616
+        },
+        "engine": "gemini-decision-1",
+        "latencyMs": 250
+      }
+    },
+    "shopify-extract": {
+      "description": "Shopify / ecommerce product extractor",
+      "url": "https://plucklive.com/api/v1/shopify-extract?url=https%3A%2F%2Fplucklive.com%2Ffor%2Fskincare",
+      "status": 200,
+      "body": {
+        "sourceUrl": "https://plucklive.com/for/skincare",
+        "title": "Pluck for Skincare & Serums | Interactive AI TikTok Shop Host",
+        "brand": "Plucklive",
+        "priceUsd": 0,
+        "currency": "USD",
+        "description": "24/7 AI video hosts that answer skincare ingredient questions live. Paste any Shopify or TikTok Shop URL to launch a grounded AI voice host and export 9:16 TikTok MP4 videos.",
+        "imageUrl": "https://plucklive.com/og.png",
+        "variants": [
+          {
+            "id": "v-default",
+            "label": "Standard",
+            "priceCents": 0,
+            "inStock": true
+          }
+        ],
+        "facts": [
+          "24/7 AI video hosts that answer skincare ingredient questions live.",
+          "Paste any Shopify or TikTok Shop URL to launch a grounded AI voice host and export 9:16 TikTok MP4 videos."
+        ]
+      }
+    },
+    "tiktok-compliance": {
+      "description": "TikTok Shop script compliance check",
+      "url": "https://plucklive.com/api/v1/tiktok-compliance?script=This%20serum%20will%20change%20your%20life%20in%207%20days%2C%20guaranteed%20results",
+      "status": 200,
+      "body": {
+        "safe": false,
+        "riskLevel": "high",
+        "violations": [
+          {
+            "rule": "Exaggerated before/after or overnight guarantee",
+            "probability": 0.962,
+            "advice": "Focus on observable texture, application, and realistic user experience instead of guarantees."
+          }
+        ],
+        "engine": "gemini-decision-1",
+        "latencyMs": 260
+      }
+    },
+    "x402-payment-required": {
+      "description": "x402 pay-per-call handshake (402, no payment made)",
+      "url": "https://plucklive.com/api/x402/url-markdown?url=https://plucklive.com",
+      "status": 402,
+      "body": {
+        "x402Version": 2,
+        "error": "Payment Required via x402 v2 (Base USDC), Tempo MPP, or x-pluck-key header. No wallet? Mint a free 30-day key with 100 calls/day at https://plucklive.com/api/keys/free and send it as x-pluck-key on this exact endpoint. Unlock $5 one-time unlimited x-pluck-key: https://plucklive.com/pricing?plan=pass | Card plans: https://mcpize.com/mcp/server-1796844864904",
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "2000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0xF6e3166Bf52751813215A0e2BF2f96B6f7DdC228"
+          }
+        ]
+      }
+    }
+  }
+}
